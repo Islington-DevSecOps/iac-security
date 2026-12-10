@@ -33,12 +33,12 @@ jobs:
           scan-type: "config"
           scan-ref: "."
           severity: ${{ inputs.severity }}
-          format: "sarif"
-          output: "trivy-scan.sarif"
+          format: "table"
+          output: "trivy-scan.text"
           exit-code: "0"
 
       - name: Download Trivy Scan Report Report
         uses: actions/upload-artifact@v4
         with:
           name: trivy-scan
-          path: trivy-scan.sarif
+          path: trivy-scan.text
