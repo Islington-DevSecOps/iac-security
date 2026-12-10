@@ -35,7 +35,7 @@ jobs:
           severity: ${{ inputs.severity }}
           format: "text"
           output: "trivy-scan.text"
-          exit-code: "0"
+          exit-code: "1"
 
       - name: Download Trivy Scan Report Report
         uses: actions/upload-artifact@v4
